@@ -1,0 +1,31 @@
+:root {
+  --vp-c-brand-1: #086654;
+  --vp-c-brand-2: #127662;
+  --vp-c-brand-3: #085b4b;
+  --vp-c-brand-soft: rgb(8 102 84 / 12%);
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+  --vp-button-brand-bg: #085b4b;
+  --vp-button-brand-hover-bg: #086654;
+  --vp-button-brand-active-bg: #06493c;
+}
+
+.dark {
+  --vp-c-brand-1: #8fe0c9;
+  --vp-c-brand-2: #77d5b9;
+  --vp-c-brand-3: #2b8d74;
+  --vp-c-brand-soft: rgb(143 224 201 / 14%);
+}
+
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.85;
+}
+
+.vp-doc :is(h1, h2, h3) {
+  overflow-wrap: break-word;
+}
+
+.VPNavBarMenuLink.active {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
